@@ -10,7 +10,7 @@
 
 ---
 
-BA locally bundled foundation for Chromium-based browser extensions, providing shared UI, storage, messaging, API, authentication, diagnostics, and packaging tools.
+A locally bundled foundation for Chromium-based browser extensions, providing shared UI, storage, messaging, API, authentication, diagnostics, and packaging tools.
 
 **Version:** see `VERSION` (`1.0.0`, unreleased). **Status:** implementation complete and tested in Chromium; manual results for Google Chrome, Microsoft Edge and Brave are **not yet recorded** (`docs/BROWSER_TESTING.md`), so those browsers are not yet claimed as verified.
 
@@ -80,10 +80,12 @@ No license has been selected yet. The specification recommends MIT but requires 
 
 ---
 
+---
+
 <div align="center">
 
-**A Fading Blade project**
+**FADING BLADE · SOFTWARE**
 
-[GitHub Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
+[Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
 
 </div>
