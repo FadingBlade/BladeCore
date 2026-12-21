@@ -89,3 +89,13 @@ No license has been selected yet. The specification recommends MIT but requires 
 [Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
 
 </div>
+
+---
+
+<div align="center">
+
+**FADINGBLADE · SOFTWARE**
+
+[Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
+
+</div>
