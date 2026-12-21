@@ -78,10 +78,6 @@ No license has been selected yet. The specification recommends MIT but requires 
 
 ---
 
----
-
----
-
 <div align="center">
 
 **FADING BLADE · SOFTWARE**
