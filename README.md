@@ -10,7 +10,7 @@
 
 ---
 
-BladeCore is the shared, locally bundled foundation for FadingBlade browser extensions. It provides a common UI design system (BladeUI), namespaced settings storage with migrations, an in-context event emitter, validated runtime messaging, lifecycle and compatibility helpers, a safe HTTPS API client, an optional authentication adapter, local logging and diagnostics, version/release metadata utilities, and Python tooling to validate and package extensions.
+BA locally bundled foundation for Chromium-based browser extensions, providing shared UI, storage, messaging, API, authentication, diagnostics, and packaging tools.
 
 **Version:** see `VERSION` (`1.0.0`, unreleased). **Status:** implementation complete and tested in Chromium; manual results for Google Chrome, Microsoft Edge and Brave are **not yet recorded** (`docs/BROWSER_TESTING.md`), so those browsers are not yet claimed as verified.
 
@@ -76,6 +76,7 @@ See `docs/EXTENSION_AUTHOR_GUIDE.md`.
 
 No license has been selected yet. The specification recommends MIT but requires the project owner to confirm. A `LICENSE` file will be added only after confirmation.
 
+---
 
 ---
 
