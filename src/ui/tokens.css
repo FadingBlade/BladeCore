@@ -1,0 +1,28 @@
+/* BladeUI design tokens that do not change with theme.
+   Colors live in themes.css. Components must use these variables, never
+   hardcoded colors. No remote fonts: Inter is used only if installed locally. */
+:root {
+  --blade-font: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --blade-font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --blade-text-xs: 0.75rem;
+  --blade-text-sm: 0.8125rem;
+  --blade-text-md: 0.9375rem;
+  --blade-text-lg: 1.125rem;
+  --blade-text-xl: 1.375rem;
+
+  --blade-space-1: 4px;
+  --blade-space-2: 8px;
+  --blade-space-3: 12px;
+  --blade-space-4: 16px;
+  --blade-space-5: 24px;
+  --blade-space-6: 32px;
+
+  --blade-radius-sm: 6px;
+  --blade-radius-md: 10px;
+  --blade-radius-lg: 14px;
+
+  --blade-control-height: 36px;
+  --blade-focus-width: 2px;
+  --blade-transition: 120ms ease;
+}

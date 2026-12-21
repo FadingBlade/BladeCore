@@ -1,0 +1,2 @@
+body { width: 280px; }
+#app { padding: var(--blade-space-4); }

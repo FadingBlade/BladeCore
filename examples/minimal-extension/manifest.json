@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Minimal BladeCore Example",
+  "version": "1.0.0",
+  "description": "The smallest useful extension built on BladeCore: a popup with a persisted theme setting.",
+  "action": { "default_popup": "src/popup.html" },
+  "permissions": ["storage"],
+  "content_security_policy": { "extension_pages": "script-src 'self'; object-src 'self'" }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "bladecore",
+  "version": "1.0.0",
+  "description": "FadingBlade BladeCore shared framework for Manifest V3 browser extensions. Metadata only; no Node.js build is required.",
+  "private": true,
+  "type": "module",
+  "license": "UNLICENSED",
+  "scripts": {}
+}

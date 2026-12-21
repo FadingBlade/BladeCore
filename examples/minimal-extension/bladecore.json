@@ -1,0 +1,5 @@
+{
+  "product": "MinimalExample",
+  "bladeCoreVersion": "1.0.0",
+  "modules": ["ui", "storage"]
+}

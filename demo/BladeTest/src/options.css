@@ -1,0 +1,12 @@
+.bt-page { max-width: 860px; margin: 0 auto; padding: var(--blade-space-5) var(--blade-space-4) var(--blade-space-6); }
+.bt-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--blade-space-3); margin-bottom: var(--blade-space-4); }
+.bt-header h1 { margin: 0; }
+.bt-stack { display: flex; flex-direction: column; gap: var(--blade-space-4); }
+.bt-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--blade-space-2); }
+.bt-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--blade-space-3); }
+.bt-table { width: 100%; border-collapse: collapse; font-size: var(--blade-text-sm); }
+.bt-table th, .bt-table td { padding: var(--blade-space-2); text-align: left; border-bottom: 1px solid var(--blade-border); }
+.bt-table th { color: var(--blade-text-muted); font-weight: 600; }
+.bt-pre { max-height: 260px; }
+.bt-inline-form { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--blade-space-2); }
+.bt-inline-form .blade-field { flex: 1 1 240px; margin-bottom: 0; }

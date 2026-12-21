@@ -1,0 +1,54 @@
+/* BladeUI base styles: reset-lite, typography, focus and reduced motion. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--blade-bg);
+  color: var(--blade-text);
+  font-family: var(--blade-font);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--blade-bg);
+  color: var(--blade-text);
+  font-size: var(--blade-text-md);
+}
+
+h1, h2, h3 { margin: 0 0 var(--blade-space-2); line-height: 1.25; font-weight: 600; }
+h1 { font-size: var(--blade-text-xl); }
+h2 { font-size: var(--blade-text-lg); }
+h3 { font-size: var(--blade-text-md); }
+p { margin: 0 0 var(--blade-space-3); }
+a { color: var(--blade-primary); }
+code, pre { font-family: var(--blade-font-mono); font-size: var(--blade-text-sm); }
+pre { margin: 0; padding: var(--blade-space-3); overflow: auto; background: var(--blade-surface-elevated); border: 1px solid var(--blade-border); border-radius: var(--blade-radius-sm); }
+
+.blade-muted { color: var(--blade-text-muted); }
+.blade-visually-hidden {
+  position: absolute !important;
+  width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+/* Visible keyboard focus for every interactive element. */
+:focus { outline: none; }
+:focus-visible {
+  outline: var(--blade-focus-width) solid var(--blade-focus-ring);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

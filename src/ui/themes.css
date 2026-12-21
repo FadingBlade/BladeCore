@@ -1,0 +1,84 @@
+/* Themes. Dark is the default. The attribute data-theme on <html> selects a
+   theme: "dark", "light" or "system" (follows prefers-color-scheme).
+   With no attribute at all, the dark palette applies. */
+
+:root,
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --blade-bg: #101318;
+  --blade-surface: #191f28;
+  --blade-surface-elevated: #222b36;
+  --blade-primary: #168bff;
+  --blade-secondary: #45c7f5;
+  --blade-on-primary: #06101a;
+  --blade-text: #f2f5f9;
+  --blade-text-muted: #929cab;
+  --blade-border: #303b49;
+  --blade-success: #32b879;
+  --blade-warning: #e7ad45;
+  --blade-danger: #e05d65;
+  --blade-on-danger: #14080a;
+  --blade-overlay: rgba(5, 8, 12, 0.7);
+  --blade-focus-ring: #45c7f5;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --blade-bg: #f5f7fa;
+  --blade-surface: #ffffff;
+  --blade-surface-elevated: #eef2f7;
+  --blade-primary: #0b66c8;
+  --blade-secondary: #0a7ea4;
+  --blade-on-primary: #ffffff;
+  --blade-text: #151a21;
+  --blade-text-muted: #4a5565;
+  --blade-border: #bcc6d3;
+  --blade-success: #17704a;
+  --blade-warning: #855400;
+  --blade-danger: #b02a35;
+  --blade-on-danger: #ffffff;
+  --blade-overlay: rgba(20, 26, 34, 0.5);
+  --blade-focus-ring: #0b66c8;
+}
+
+@media (prefers-color-scheme: light) {
+  :root[data-theme="system"] {
+    color-scheme: light;
+    --blade-bg: #f5f7fa;
+    --blade-surface: #ffffff;
+    --blade-surface-elevated: #eef2f7;
+    --blade-primary: #0b66c8;
+    --blade-secondary: #0a7ea4;
+    --blade-on-primary: #ffffff;
+    --blade-text: #151a21;
+    --blade-text-muted: #4a5565;
+    --blade-border: #bcc6d3;
+    --blade-success: #17704a;
+    --blade-warning: #855400;
+    --blade-danger: #b02a35;
+    --blade-on-danger: #ffffff;
+    --blade-overlay: rgba(20, 26, 34, 0.5);
+    --blade-focus-ring: #0b66c8;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-theme="system"] {
+    color-scheme: dark;
+    --blade-bg: #101318;
+    --blade-surface: #191f28;
+    --blade-surface-elevated: #222b36;
+    --blade-primary: #168bff;
+    --blade-secondary: #45c7f5;
+    --blade-on-primary: #06101a;
+    --blade-text: #f2f5f9;
+    --blade-text-muted: #929cab;
+    --blade-border: #303b49;
+    --blade-success: #32b879;
+    --blade-warning: #e7ad45;
+    --blade-danger: #e05d65;
+    --blade-on-danger: #14080a;
+    --blade-overlay: rgba(5, 8, 12, 0.7);
+    --blade-focus-ring: #45c7f5;
+  }
+}

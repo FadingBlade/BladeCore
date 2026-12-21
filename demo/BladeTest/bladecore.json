@@ -1,0 +1,5 @@
+{
+  "product": "BladeTest",
+  "bladeCoreVersion": "1.0.0",
+  "modules": ["core", "ui", "storage", "api", "auth", "logging", "updates", "utilities"]
+}
